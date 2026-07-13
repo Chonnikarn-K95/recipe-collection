@@ -1,0 +1,23 @@
+{
+  "recipes": [
+    {
+      "title": "ต้มยำกุ้ง",
+      "ingredients": "กุ้ง, ตะไคร้",
+      "steps": "ต้ม, ปรุงรส",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "ผัดไทย",
+      "ingredients": "เส้น, กุ้ง, ถั่วงอก",
+      "steps": "ผัดกับน้ำซอส"
+    },
+    {
+      "title": "แกงจืด",
+      "ingredients": "ผักชี",
+      "steps": "หั่นผักชี",
+      "id": "PUEmUtRBrlo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
